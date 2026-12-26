@@ -1,5 +1,5 @@
 <ul>Classic Crew Sprite and Fortegreen Color Mod
-A simple BepInEx mod for Classic Crew.
+<ul>A simple BepInEx mod for Classic Crew.
 
 Features:
 Adds the colors Sprite and Fortegreen to the game.
