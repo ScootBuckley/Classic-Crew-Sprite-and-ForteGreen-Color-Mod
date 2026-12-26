@@ -12,3 +12,7 @@ Installation:
 Install the required dependencies.
 Place SpriteForteColorMod.dll into your BepInEx/plugins folder.
 Launch the game and enjoy your new colors!
+
+Credits:
+Special thanks to GiantPreston for creating Classic Crew.
+Mod creating ScootBuckley.
