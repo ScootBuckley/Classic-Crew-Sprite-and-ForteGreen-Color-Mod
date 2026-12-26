@@ -6,7 +6,7 @@ A simple BepInEx mod for Classic Crew.
 
 <h3>Requirements:</h3>
 <li>Classic Crew https://amongusclassic.xyz/
-<li>BepInEx 5.4.23.6 https://github.com/bepinex/bepinex/releases
+<li>BepInEx win x86 5.4.23.6 https://github.com/bepinex/bepinex/releases
 
 <h3>Installation:</h3>
 <li>Install the required dependencies.
