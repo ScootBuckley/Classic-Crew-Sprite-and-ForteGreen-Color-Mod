@@ -5,8 +5,8 @@ A simple BepInEx mod for Classic Crew.
 <li>Adds the colors Sprite and Fortegreen to the game.
 
 <h3>Requirements:</h3>
-<li> [Classic Crew](url)
-<li> [BepInEx 5.4.23.6]([url](https://github.com/bepinex/bepinex/releases))
+[Classic Crew](url)
+[BepInEx 5.4.23.6]([url](https://github.com/bepinex/bepinex/releases))
 
 <h3>Installation:</h3>
 <li>Install the required dependencies.
