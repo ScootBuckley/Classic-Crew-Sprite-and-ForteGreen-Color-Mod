@@ -1,18 +1,18 @@
-Classic Crew Sprite and Fortegreen Color Mod
+<h2>Classic Crew Sprite and Fortegreen Color Mod
 A simple BepInEx mod for Classic Crew.
 
-Features:
+<h1>Features:
 <li>Adds the colors Sprite and Fortegreen to the game.
 
-Requirements:
+<h1>Requirements:
 <li>[Classic Crew](url)
 <li>[BepInEx 5.4.23.6](url)
 
-Installation:
+<h1>Installation:
 <li>Install the required dependencies.
 <li>Place SpriteForteColorMod.dll into your BepInEx/plugins folder.
 <li>Launch the game and enjoy your new colors!
 
-Credits:
+<h1>Credits:
 <li>Special thanks to GiantPreston for creating Classic Crew
 <li>Mod creating ScootBuckley.
