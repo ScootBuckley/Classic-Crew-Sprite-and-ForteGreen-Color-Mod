@@ -2,7 +2,7 @@
 A simple BepInEx mod for Classic Crew.
 
 <h3>Features:</h3>
-<li>Adds the colors Sprite,Fortegreen,Limon,Silver,Olive and Saturated Yellow to the game.
+<li>Adds the Sprite,Fortegreen,Limon,Silver,Olive and Saturated Yellow colors to the game.
 
 <h3>Requirements:</h3>
 <li>Classic Crew https://amongusclassic.xyz/
