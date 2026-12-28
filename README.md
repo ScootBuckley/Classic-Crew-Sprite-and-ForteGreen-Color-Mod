@@ -1,8 +1,8 @@
-<h2>Classic Crew Sprite and Fortegreen Color Mod</h2>
+<h2>Classic Crew Unused Colours Mod</h2>
 A simple BepInEx mod for Classic Crew.
 
 <h3>Features:</h3>
-<li>Adds the colors Sprite and Fortegreen to the game.
+<li>Adds the colors Sprite,Fortegreen,Limon,Silver,Olive and Saturated Yellow to the game.
 
 <h3>Requirements:</h3>
 <li>Classic Crew https://amongusclassic.xyz/
@@ -10,7 +10,7 @@ A simple BepInEx mod for Classic Crew.
 
 <h3>Installation:</h3>
 <li>Install the required dependencies.
-<li>Place SpriteForteColorMod.dll into your BepInEx/plugins folder.
+<li>Place UnusedColours.dll into your BepInEx/plugins folder.
 <li>Launch the game and enjoy your new colors!
 
 <h3>Credits:</h3>
